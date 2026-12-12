@@ -7,7 +7,6 @@ import {
   Github,
   Mail,
   Menu,
-  Phone,
   X,
 } from 'lucide-react'
 import { experience } from './config/experience'
@@ -23,7 +22,9 @@ const navigation = [
   ['Education', '#education'],
   ['Contact', '#contact'],
 ] as const
-const industryDomains = [...new Set(experience.map((item) => item.domain))]
+const industryDomains = [
+  ...new Set(experience.flatMap((item) => item.industry ? [item.industry] : [])),
+]
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -135,9 +136,8 @@ function App() {
             <div className="about-text">
               <p>{profile.summary}</p>
               <p>
-                Experience across {industryDomains.join(', ')}, from backend
-                APIs and transaction processing to cloud deployments and test
-                automation.
+                Experience across {industryDomains.join(', ')}, with additional
+                work on test automation for distributed IoT systems.
               </p>
               <a href="#experience" className="text-link">
                 Explore my experience <ArrowRight size={15} />
@@ -169,7 +169,7 @@ function App() {
                     <div className="timeline-company">
                       {item.company} <span>· {item.context}</span>
                     </div>
-                    <div className="experience-domain">{item.domain}</div>
+                    <div className="experience-domain">{item.industry ?? item.context}</div>
                     <ul className="detail-list">
                       {item.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
                     </ul>
@@ -182,10 +182,10 @@ function App() {
         </section>
 
         <section id="projects" className="section page-wrap">
-          <div className="section-kicker">03 / SELECTED PROJECT</div>
+          <div className="section-kicker">03 / FEATURED CASE STUDY</div>
           <div className="section-heading">
-            <h2>Built for real workflows<span>.</span></h2>
-            <p>Backend services and reliability patterns applied to healthcare claims and payments.</p>
+            <h2>TruCare<span>.</span></h2>
+            <p>A detailed look at healthcare claims services, service communication, and payment reliability.</p>
           </div>
           <div className="project-list">
             {projects.map((project) => {
@@ -193,7 +193,7 @@ function App() {
               return (
                 <article className="project-card" key={project.name}>
                   <div className="project-card-top">
-                    <span>{project.domain.toUpperCase()}</span>
+                    <span>FEATURED CASE STUDY · {project.domain.toUpperCase()}</span>
                     <Icon size={22} strokeWidth={1.4} />
                   </div>
                   <div className="project-heading">
@@ -205,11 +205,49 @@ function App() {
                       View repository <ArrowUpRight size={15} />
                     </a>
                   </div>
-                  <p className="project-description">{project.description}</p>
+                  <div className="project-problem">
+                    <h4>Problem</h4>
+                    <p>{project.problem}</p>
+                  </div>
+                  <figure className="architecture">
+                    <figcaption>Platform architecture · service communication and persistence</figcaption>
+                    <div className="architecture-flow">
+                      <div className="architecture-node gateway-node">
+                        <span className="architecture-label">ENTRY POINT</span>
+                        <strong>API Gateway</strong>
+                        <small>Spring Cloud Gateway</small>
+                      </div>
+                      <div className="architecture-connector" aria-hidden="true"><span>routes</span><b>→</b></div>
+                      <div className="architecture-node services-node">
+                        <span className="architecture-label">APPLICATION SERVICES</span>
+                        <div className="service-list">
+                          {['Auth', 'Claims', 'Members', 'Providers', 'Documents', 'Care', 'Notifications', 'Settlements', 'Payments'].map((service) => (
+                            <span key={service}>{service}</span>
+                          ))}
+                        </div>
+                        <small className="service-communication">Inter-service validation · Spring Cloud OpenFeign</small>
+                      </div>
+                      <div className="architecture-connector" aria-hidden="true"><span>data &amp; documents</span><b>→</b></div>
+                      <div className="architecture-node data-node">
+                        <span className="architecture-label">PERSISTENCE</span>
+                        <strong>PostgreSQL</strong>
+                        <strong>AWS S3</strong>
+                        <small>Database · object storage</small>
+                      </div>
+                    </div>
+                    <p className="architecture-note">
+                      Technologies and service boundaries shown are from the project description; the diagram does not imply a distributed transaction protocol or per-service database ownership.
+                    </p>
+                  </figure>
                   <div className="project-detail-grid">
-                    {project.highlights.map((highlight) => (
-                      <p key={highlight}>{highlight}</p>
-                    ))}
+                    <section className="project-group">
+                      <h4>Engineering solutions</h4>
+                      {project.solutions.map((item) => <p key={item}>{item}</p>)}
+                    </section>
+                    <section className="project-group">
+                      <h4>Reliability &amp; transaction handling</h4>
+                      {project.reliability.map((item) => <p key={item}>{item}</p>)}
+                    </section>
                   </div>
                   <div className="tag-row">
                     {project.technologies.map((technology) => <span key={technology}>{technology}</span>)}
@@ -257,7 +295,7 @@ function App() {
           <div className="contact-panel">
             <div className="section-kicker">06 / CONTACT</div>
             <h2>Have a good problem<br />to <em>solve?</em></h2>
-            <p>Reach out directly by email or phone, or find my work on GitHub.</p>
+            <p>Reach out by email or explore my work on GitHub.</p>
             <div className="contact-links">
               <a className="button-primary" href={`mailto:${profile.email}`}>
                 Email me <ArrowUpRight size={16} />
@@ -270,7 +308,6 @@ function App() {
           </div>
           <div className="contact-details">
             <a href={`mailto:${profile.email}`}><Mail size={16} />{profile.email}</a>
-            <a href={`tel:${profile.phone.replace(/\s/g, '')}`}><Phone size={16} />{profile.phone}</a>
             <a href={profile.githubUrl} target="_blank" rel="noreferrer"><Github size={16} />GitHub</a>
           </div>
         </section>

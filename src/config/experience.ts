@@ -3,7 +3,7 @@ export interface ExperienceEntry {
   role: string
   company: string
   context: string
-  domain: string
+  industry?: string
   highlights: string[]
 }
 
@@ -13,7 +13,7 @@ export const experience: ExperienceEntry[] = [
     role: 'Senior Software Engineer',
     company: 'Tata Consultancy Services',
     context: 'Client: Allianz',
-    domain: 'Insurance',
+    industry: 'Insurance',
     highlights: [
       'Reduced incomplete accident claims by introducing dynamic eNOL flows for third-party vehicle capture.',
       'Cut manual data entry during claim submission by integrating the VRM API to fetch vehicle details.',
@@ -26,7 +26,7 @@ export const experience: ExperienceEntry[] = [
     role: 'Senior Software Engineer',
     company: 'Infinite Computer Solutions',
     context: 'Product: Zyter TruCare',
-    domain: 'Healthcare',
+    industry: 'Healthcare',
     highlights: [
       'Containerized backend services and deployed applications on AWS EKS using Docker, ECR, and Helm.',
       'Built Jenkins CI/CD pipelines to automate deployments and improve release consistency.',
@@ -39,7 +39,7 @@ export const experience: ExperienceEntry[] = [
     role: 'Software Engineer',
     company: 'LTIMindtree',
     context: 'Client: Citigroup',
-    domain: 'Banking',
+    industry: 'Banking',
     highlights: [
       'Built high-volume transaction microservices with strong data consistency guarantees.',
       'Developed REST APIs for transaction validation and workflow management.',
@@ -51,8 +51,7 @@ export const experience: ExperienceEntry[] = [
     period: 'Mar 2019 — Mar 2021',
     role: 'Systems Engineer',
     company: 'TeamLease',
-    context: 'Deputed to Schneider Electric',
-    domain: 'Distributed IoT systems',
+    context: 'Distributed IoT systems',
     highlights: [
       'Developed automated test frameworks for distributed IoT systems, reducing manual testing effort.',
       'Improved release reliability through systematic test automation and continuous integration.',

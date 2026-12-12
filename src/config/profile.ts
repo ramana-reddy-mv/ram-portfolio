@@ -7,7 +7,6 @@ export interface Profile {
   expertiseLine: string
   summary: string
   experience: string
-  phone: string
   email: string
   githubUrl: string
   linkedinUrl?: string
@@ -29,7 +28,6 @@ export const profile: Profile = {
   summary:
     'Strong expertise in Java, Spring Boot, REST APIs, distributed systems, and system design (HLD/LLD), with hands-on experience in service-to-service communication, idempotency, fault tolerance, caching, and cloud-native deployments.',
   experience: '7+ years of experience',
-  phone: '+91 7799150283',
   email: 'ram.mvrr@gmail.com',
   githubUrl: 'https://github.com/ramana-reddy-mv',
   resumeUrl: '/resume.pdf',
