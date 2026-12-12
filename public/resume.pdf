@@ -1,0 +1,200 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5154 >>
+stream
+0.05 0.07 0.08 rg
+0.08 0.08 0.08 rg
+BT /F2 22 Tf 46 761 Td (Ramana Reddy MV) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 12 Tf 46 748 Td (Senior Java Backend Engineer) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 735 Td (Bengaluru, India | +91 7799150283 | ram.mvrr@gmail.com) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 722 Td (LinkedIn | GitHub: github.com/ramana-reddy-mv) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 709 Td (7+ Years Experience | Java 17 | Spring Boot | Microservices | SQL | AWS) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 696 Td (Insurance | Healthcare | Banking) Tj ET
+0.45 0.68 0.18 rg
+BT /F2 11 Tf 46 678 Td (SUMMARY) Tj ET
+0.08 0.08 0.08 rg
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 661 Td (Strong expertise in Java, Spring Boot, REST APIs, distributed systems, and system design \(HLD/LLD\), with) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 648 Td (hands-on experience in service-to-service communication, idempotency, fault tolerance, caching, and cloud-native) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 635 Td (deployments.) Tj ET
+0.45 0.68 0.18 rg
+BT /F2 11 Tf 46 617 Td (TECHNICAL SKILLS) Tj ET
+0.08 0.08 0.08 rg
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 600 Td (Languages: Java, Python, SQL) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 587 Td (Core Java: Java 8/11/17, Collections, Streams API, Multithreading, Concurrency, Exception Handling, Generics,) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 574 Td (Lambda Expressions) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 561 Td (Frameworks: Spring Boot, Spring MVC, Spring Cloud, Spring Security, Spring Data, Hibernate, JPA) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 548 Td (Architecture: Microservices, Event-Driven Architecture, REST APIs, API Gateway, Circuit Breaker, Distributed) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 535 Td (Systems, System Design, HLD, LLD, Scalability) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 522 Td (Cloud & DevOps: AWS \(EKS, ECR, EFS, EC2\), Docker, Kubernetes, Helm, Jenkins, CI/CD, Maven, Gradle) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 509 Td (Security: JWT, OAuth2, Spring Security, RBAC) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 496 Td (Databases & Cache: MySQL, PostgreSQL, Oracle, SQL Server, Database Optimization, Caching) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 483 Td (Frontend: React.js \(Basics\), JavaScript \(ES6+\), HTML5, CSS3) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 470 Td (Tools: Git, Postman, Swagger, OpenAPI, JIRA, IntelliJ IDEA, JSON, XML, Log4j, SLF4J, JUnit, Mockito) Tj ET
+0.45 0.68 0.18 rg
+BT /F2 11 Tf 46 452 Td (EXPERIENCE) Tj ET
+0.08 0.08 0.08 rg
+0.08 0.08 0.08 rg
+BT /F2 9 Tf 46 431 Td (Senior Software Engineer | Tata Consultancy Services | Client: Allianz | Insurance) Tj ET
+0.40 0.42 0.45 rg
+BT /F1 8.5 Tf 46 418 Td (May 2025 - Present) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 405 Td (- Reduced incomplete accident claims by introducing dynamic eNOL flows for third-party vehicle) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 392 Td (  capture.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 379 Td (- Cut manual data entry time by integrating VRM API to auto-fetch vehicle details during claim) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 366 Td (  submission.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 353 Td (- Improved claim data accuracy by building backend-driven conditional journeys with strict field-level) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 340 Td (  validations.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 327 Td (- Designed secure REST APIs with Spring Boot, JWT authentication, and role-based access control) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 314 Td (  \(RBAC\).) Tj ET
+0.08 0.08 0.08 rg
+BT /F2 9 Tf 46 297 Td (Senior Software Engineer | Infinite Computer Solutions | Product: Zyter TruCare) Tj ET
+0.40 0.42 0.45 rg
+BT /F1 8.5 Tf 46 284 Td (Mar 2023 - Apr 2025 | Healthcare Domain) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 271 Td (- Containerized backend services and deployed applications on AWS EKS using Docker, ECR, and Helm.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 258 Td (- Built Jenkins CI/CD pipelines to automate deployments and improve release consistency.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 245 Td (- Improved service throughput through Kubernetes deployment optimization and database query tuning.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 232 Td (- Worked on backend microservices and REST API integrations supporting healthcare workflows.) Tj ET
+0.08 0.08 0.08 rg
+BT /F2 9 Tf 46 215 Td (Software Engineer | LTIMindtree | Client: Citigroup | Banking) Tj ET
+0.40 0.42 0.45 rg
+BT /F1 8.5 Tf 46 202 Td (Mar 2021 - Mar 2023) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 189 Td (- Built high-volume transaction microservices with strong data consistency guarantees.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 176 Td (- Developed REST APIs for transaction validation and workflow management.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 163 Td (- Optimized SQL queries and implemented Redis caching to improve API performance.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 150 Td (- Implemented idempotency to prevent duplicate transaction processing in distributed systems.) Tj ET
+0.45 0.68 0.18 rg
+BT /F1 8 Tf 520 25 Td (1 / 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3111 >>
+stream
+0.05 0.07 0.08 rg
+0.08 0.08 0.08 rg
+BT /F2 9 Tf 46 773 Td (Systems Engineer | TeamLease | Deputed to Schneider Electric) Tj ET
+0.40 0.42 0.45 rg
+BT /F1 8.5 Tf 46 760 Td (Mar 2019 - Mar 2021) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 747 Td (- Developed automated test frameworks for distributed IoT systems, reducing manual testing effort.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 734 Td (- Improved release reliability through systematic test automation and continuous integration.) Tj ET
+0.45 0.68 0.18 rg
+BT /F2 11 Tf 46 716 Td (KEY PROJECT) Tj ET
+0.08 0.08 0.08 rg
+0.08 0.08 0.08 rg
+BT /F2 9 Tf 46 695 Td (TruCare - Healthcare Insurance Claims Platform) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 682 Td (Java | Spring Boot | Spring Cloud | JWT | Eureka | API Gateway | PostgreSQL | AWS S3 | Docker | Kubernetes) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 669 Td (Repository: https://github.com/ramana-reddy-mv/trucare) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 656 Td (- Built a healthcare claims platform with services covering authentication, claims, members,) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 643 Td (  providers, documents, care, notifications, settlements, and payments.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 630 Td (- Implemented service-to-service communication using Spring Cloud OpenFeign to validate member and) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 617 Td (  provider information across services.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 604 Td (- Implemented fraud detection engine cross-validating billed services against documents, flagging) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 591 Td (  duplicate charges and mismatches.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 578 Td (- Implemented idempotent APIs using request fingerprints and database constraints to prevent duplicate) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 565 Td (  claim and payment processing.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 552 Td (- Designed claim lifecycle workflows with state-based validation to prevent invalid status) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 539 Td (  transitions.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 526 Td (- Implemented settlement and payment workflows with persistent transaction records, audit history, and) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 513 Td (  concurrency controls.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 500 Td (- Implemented retry, circuit breaker, and durable callback delivery mechanisms to handle downstream) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 487 Td (  service failures.) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 474 Td (- Integrated service discovery through Eureka and centralized routing through Spring Cloud API) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 461 Td (  Gateway.) Tj ET
+0.45 0.68 0.18 rg
+BT /F2 11 Tf 46 443 Td (EDUCATION) Tj ET
+0.08 0.08 0.08 rg
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 426 Td (Bachelor of Technology - Computer Science Engineering | 2013-2017) Tj ET
+0.08 0.08 0.08 rg
+BT /F1 8.5 Tf 46 413 Td (Gates Institute of Technology, JNTU-Anantapur University) Tj ET
+0.45 0.68 0.18 rg
+BT /F1 8 Tf 520 25 Td (2 / 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+0000005608 00000 n 
+0000005744 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8907
+%%EOF
