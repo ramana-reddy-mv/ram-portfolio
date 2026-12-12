@@ -13,14 +13,14 @@ npm run dev
 
 Open the local URL printed by Vite (normally http://localhost:5173).
 
-## Build
+## Build and preview
 
 ```bash
 npm run build
 npm run preview
 ```
 
-The production site is generated in `dist/`. The `public/resume.pdf` file is copied to `dist/resume.pdf` and served from the Resume download link.
+The production site is generated in `dist/`. `npm run preview` builds the site and serves it locally with Wrangler. The `public/resume.pdf` file is copied to `dist/resume.pdf` and served from the Resume download link.
 
 ## Update portfolio content
 
@@ -32,14 +32,25 @@ The production site is generated in `dist/`. The `public/resume.pdf` file is cop
 
 No profile data is loaded from environment variables. `.env` is ignored by Git and should only be used for build configuration if it becomes necessary.
 
-## Free Cloudflare Pages deployment
+## Deploy to Cloudflare Workers with Workers Builds
 
-1. Push this project to a GitHub repository.
-2. In the Cloudflare dashboard, go to **Workers & Pages** → **Create** → **Pages** → **Connect to Git**, then select the repository.
-3. Use these build settings:
-   - **Framework preset:** Vite
-   - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
-4. Save and deploy. Cloudflare provides a `*.pages.dev` URL and deploys future pushes automatically.
+The `wrangler.jsonc` configuration deploys the existing Vite `dist/` output as static Worker assets and enables SPA fallback for client-side routes.
 
-The project is a static site and needs no server-side environment variables or backend.
+1. Push the project to a GitHub repository and connect it in the Cloudflare dashboard under **Workers & Pages** → **Create** → **Workers Builds**.
+2. Set the build command to `npm run build`.
+3. Set the deploy command to `npx wrangler deploy`.
+4. Save and deploy. Wrangler is installed from the project’s development dependencies during the build.
+
+To deploy manually from a local checkout, authenticate with `npx wrangler login`, then run:
+
+```bash
+npm run deploy
+```
+
+For a local production preview using Wrangler:
+
+```bash
+npm run preview
+```
+
+The project is a static site and needs no server-side environment variables or backend. Do not commit `.env` files or local Wrangler secrets.
